@@ -1,5 +1,7 @@
 # Symmetric Rank-14 Bilinear Multiplication in $\mathbb{F}_3[x]/(x^6 + 1)$ and $\mathbb{F}_9[t]/(t^3)$
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25137340.svg)](https://doi.org/10.5281/zenodo.25137340)
+
 This release establishes a new upper bound on the bilinear complexity (tensor rank of multiplication) of length-6 negacyclic convolution over $\mathbb{F}_3$:
 
 $$\mathbf{R}_{\mathbb{F}_3}\!\bigl(\mathrm{C}_6^-\bigr) \le \mathbf{R}_{\mathbb{F}_3}^{\mathrm{sym}}\!\bigl(\mathrm{C}_6^-\bigr) \le \mathbf{14}, \qquad \mathrm{C}_6^- := \mathbb{F}_3[x]/(x^6 + 1),$$
@@ -42,7 +44,7 @@ $$\Phi : \mathbb{F}_9[t]/(t^3) \;\xrightarrow{\;\sim\;}\; \mathbb{F}_3[x]/(x^6 +
 
 The natural compositional construction evaluates multiplication in $\mathbb{F}_9[t]/(t^3)$ via $\mathbf{R}_{\mathbb{F}_9}(T_3) = 5$ multiplications in $\mathbb{F}_9$ and expands each $\mathbb{F}_9$ multiplication via $\mathbf{R}_{\mathbb{F}_3}(\mathbb{F}_9) = 3$ multiplications in $\mathbb{F}_3$, yielding $5 \times 3 = 15$ nonscalar multiplications.
 
-By running a ternary bit-sliced flip-graph search (with projective canonicalization, multi-term fiber Gaussian collapse, targeted plus/split transitions, and $\mathrm{Aut}(\mathrm{C}_6^-)$ sparsification), we found a **non-compositional, symmetric rank-14 decomposition** that couples coefficients across the $t$-filtration $(1, t, t^2)$ and the $\mathbb{F}_9$-basis $(1, i)$, strictly breaking the $5 \times 3 = 15$ tensor-product barrier.
+The explicit **non-compositional, symmetric rank-14 decomposition** below that couples coefficients across the $t$-filtration $(1, t, t^2)$ and the $\mathbb{F}_9$-basis $(1, i)$, strictly breaking the $5 \times 3 = 15$ tensor-product barrier.
 
 ---
 
