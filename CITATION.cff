@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this symmetric rank-14 F_3[x]/(x^6 + 1) bilinear multiplication tensor or its derived schemes, please cite this release."
+title: "Symmetric Rank-14 Bilinear Multiplication in F_3[x]/(x^6 + 1) and F_9[t]/(t^3)"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/f3-negacyclic-cn6-rank14"
+keywords:
+  - bilinear complexity
+  - tensor rank
+  - polynomial multiplication
+  - negacyclic convolution
+  - finite fields
+  - F_3
+  - algebraic complexity theory

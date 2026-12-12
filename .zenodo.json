@@ -1,0 +1,22 @@
+{
+  "title": "Symmetric Rank-14 Bilinear Multiplication in F_3[x]/(x^6 + 1) and F_9[t]/(t^3)",
+  "upload_type": "dataset",
+  "description": "Explicit symmetric (U = V) rank-14 bilinear multiplication algorithm over F_3 for length-6 negacyclic convolution C_6^- = F_3[x]/(x^6 + 1), strictly improving the previously published upper bound of 15 (Barbulescu, Detrey, Estibals, and Zimmermann, WAIFI 2012; confirmed in Wang, arXiv:2603.07280v11, August 2026, Table 7) and narrowing the open interval from [12, 15] to [12, 14]. Also includes explicit symmetric rank-14 tensors for the isomorphic F_3-algebras F_9[t]/(t^3) (breaking the 5 * 3 = 15 compositional tensor-product bound, with 36 nonzeros in U and 40 in W), F_3[x]/((x^2 + x + 2)^3), and F_3[x]/((x^2 + 2x + 2)^3), plus the derived symmetric rank-24 CRT tensor for length-12 cyclic convolution C_12 = F_3[x]/(x^12 - 1), together with zero-dependency Python 3, SageMath, and Magma verifiers.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "bilinear complexity",
+    "tensor rank",
+    "polynomial multiplication",
+    "negacyclic convolution",
+    "finite fields",
+    "F_3",
+    "algebraic complexity theory"
+  ],
+  "license": "mit",
+  "version": "1.0.0"
+}

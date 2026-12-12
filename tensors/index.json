@@ -1,0 +1,108 @@
+{
+  "field": "F_3",
+  "schemes": {
+    "f3_cn6_sym_r14": {
+      "file": "tensors/f3_cn6_sym_r14.txt",
+      "name": "C_6^- = F_3[x]/(x^6 + 1)",
+      "algebra_type": "poly_mod",
+      "modulus": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "modulus_str": "x^6 + 1",
+      "dim": 6,
+      "rank": 14,
+      "symmetric": true,
+      "nnz_U": 47,
+      "nnz_W": 47,
+      "sha256": "0f3ffbc6d331786c51bf2c0d1ca3a1cfeffd0e2b441b039cec7c954d336ee725"
+    },
+    "f9_t3_sym_r14": {
+      "file": "tensors/f9_t3_sym_r14.txt",
+      "name": "F_9[t]/(t^3) over F_3",
+      "algebra_type": "f9_t3",
+      "modulus": null,
+      "modulus_str": "F_9[t]/(t^3), F_9 = F_3[i]/(i^2 + 1)",
+      "dim": 6,
+      "rank": 14,
+      "symmetric": true,
+      "nnz_U": 36,
+      "nnz_W": 40,
+      "sha256": "774068a9304da4ce549fb7d74afc27681a391ab0dc2bd7a58ef3263b27d8eeb0"
+    },
+    "f3_q1_cube_sym_r14": {
+      "file": "tensors/f3_q1_cube_sym_r14.txt",
+      "name": "F_3[x]/((x^2 + x + 2)^3)",
+      "algebra_type": "poly_mod",
+      "modulus": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "modulus_str": "(x^2 + x + 2)^3 = x^6 + x^3 + 2",
+      "dim": 6,
+      "rank": 14,
+      "symmetric": true,
+      "nnz_U": 50,
+      "nnz_W": 57,
+      "sha256": "9d94351dac51ee41f0bd16aa92583179b106852b0c65eb490110899a5bf6df91"
+    },
+    "f3_q2_cube_sym_r14": {
+      "file": "tensors/f3_q2_cube_sym_r14.txt",
+      "name": "F_3[x]/((x^2 + 2x + 2)^3)",
+      "algebra_type": "poly_mod",
+      "modulus": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "modulus_str": "(x^2 + 2x + 2)^3 = x^6 + 2x^3 + 2",
+      "dim": 6,
+      "rank": 14,
+      "symmetric": true,
+      "nnz_U": 51,
+      "nnz_W": 54,
+      "sha256": "f9ced1ba62c23734ee55c90be96c3b053c87a6ec8178e9330b8bddb75eaa6a85"
+    },
+    "f3_c12_sym_r24": {
+      "file": "tensors/f3_c12_sym_r24.txt",
+      "name": "C_12 = F_3[x]/(x^12 - 1)",
+      "algebra_type": "poly_mod",
+      "modulus": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "modulus_str": "x^12 - 1 = (x - 1)^3 (x + 1)^3 (x^2 + 1)^3",
+      "dim": 12,
+      "rank": 24,
+      "symmetric": true,
+      "nnz_U": 182,
+      "nnz_W": 194,
+      "sha256": "cb8bda720c8a326a2e44375fd9d8a1c261a588adb491ee34eefb4a6921c8ac9e"
+    }
+  }
+}
